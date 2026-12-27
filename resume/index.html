@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nur Haziqah Binti Azmi | Game Design & Development</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="hi(1).jpg" alt="Nur Haziqah Binti Azmi" class="profile-pic" />
+
+      <div class="header-info">
+        <h1>Nur Haziqah Binti Azmi</h1>
+        <p class="subtitle">Diploma in Game Design & Development Student • UPSI (Semester 5)</p>
+        <div class="contact-links">
+          <span>Kulai, Johor</span>
+          <a href="mailto:nurhaziqahazmi48@gmail.com">nurhaziqahazmi48@gmail.com</a>
+          <a href="tel:+601111486921">+60 11-1148 6921</a>
+          <a href="https://hazzy4.itch.io/" target="_blank">itch.io</a>
+          <a href="https://www.linkedin.com/in/nur-haziqah-a10477434?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">LinkedIn</a>
+          <!-- Tukar ke .docx kalau kau guna fail Word -->
+          <a href="NurHaziqahBintiAzmiResume (1).pdf" download class="btn-resume">Download Resume ↓</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- NAVIGATION BAR (BUTTON SECTION BY SECTION) -->
+    <nav class="section-nav">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#experience">Art & Design</a>
+      <a href="#skills">Skills</a>
+      <a href="#events">Events</a>
+      <a href="#references">References</a>
+      <a href="#contact" class="nav-contact">Contact Me</a>
+    </nav>
+
+    <main>
+      <section id="about">
+        <h2>About Me</h2>
+        <p class="summary">
+          Diploma in Game Design & Development student at Universiti Pendidikan Sultan Idris (UPSI), currently in Semester 5 (expected graduation 2027). Experienced in Unity 2D game development, C# programming, game mechanics, level design, and visual storytelling. Seeking a <strong>12-week industrial training placement</strong>.
+        </p>
+
+        <div class="info-banner">
+          <div>
+            <strong>Industrial Training Period</strong>
+            <p>22 March 2027 – 11 June 2027 (12 weeks)</p>
+          </div>
+          <div>
+            <strong>Academic Highlights</strong>
+            <p>GPA: 3.50 • CGPA: 3.49 • MUET: Band 3.5</p>
+          </div>
+          <div>
+            <strong>Languages</strong>
+            <p>Malay (Native) • English (Intermediate)</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Selected Game Projects</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Cashier Anomaly</h3>
+            <span class="badge badge-wip">Final Year Project • In Development</span>
+            <p>A 2D anime art horror game set during a 3-day supermarket night shift.</p>
+            <ul>
+              <li>Price & discount calculation cashier mechanics.</li>
+              <li>Anomaly-defense gameplay using a wooden stick under the counter.</li>
+              <li>2D anime visual style & suspenseful atmosphere.</li>
+            </ul>
+            <div class="btn-row">
+              <span class="btn-disabled">Coming Soon (No Link Yet)</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Dark Forest</h3>
+            <span class="badge">2D Survival Platformer • Unity</span>
+            <p>A survival platformer inspired by outdoor thriller themes.</p>
+            <ul>
+              <li>Thermal health mechanics with warming torches & freeze overlays.</li>
+              <li>Cave enemies (snakes & bats), fruit pickups, and bear pursuit sequences.</li>
+              <li>Multi-page comic ending cutscene.</li>
+            </ul>
+            <div class="btn-row">
+              <a class="btn" href="https://hazzy4.itch.io/darkforest" target="_blank">Play / View on itch.io ↗</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Earth Mission</h3>
+            <span class="badge">2D Educational Game • Unity</span>
+            <p>An environmental awareness game built across 3 interactive levels.</p>
+            <ul>
+              <li>Park trash collection mechanics.</li>
+              <li>Waste sorting mini-game (plastic, glass, paper).</li>
+              <li>Timed 6-question environmental quiz.</li>
+            </ul>
+            <div class="btn-row">
+              <a class="btn" href="https://hazzy4.itch.io/earth-mission" target="_blank">Play / View on itch.io ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALERI 15 GAMBAR TERBARU -->
+      <section id="gallery">
+        <h2>Game Dev & Art Gallery</h2>
+        <p class="summary" style="margin-bottom: 1rem;">
+          Behind-the-scenes snapshots during game development in Unity, character designs, storyboards, and digital illustrations. Click any image to view full size.
+        </p>
+
+        <div class="gallery-grid">
+          <!-- Digital Art & Illustrations -->
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="art1.jpg" alt="Art 1" />
+            <div class="gallery-caption">Artwork 1<span>Digital illustration</span></div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="art2.jpg" alt="Art 2" />
+            <div class="gallery-caption">Artwork 2<span>Digital illustration</span></div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="art3.jpg" alt="Art 3" />
+            <div class="gallery-caption">Artwork 3<span>Digital illustration</span></div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="art4.jpg" alt="Art 4" />
+            <div class="gallery-caption">Artwork 4<span>Digital illustration</span></div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="art5.jpg" alt="Art 5" />
+            <div class="gallery-caption">Artwork 5<span>Digital illustration</span></div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="art6.jpg" alt="Art 6" />
+            <div class="gallery-caption">Artwork 6<span>Digital illustration</span></div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="art7.png" alt="Art 7" />
+            <div class="gallery-caption">Artwork 7<span>2D character / concept art</span></div>
+          </div>
+
+          <!-- Behind the Scenes (Game Development) -->
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="bts.jpg" alt="BTS" />
+            <div class="gallery-caption">Dev Snapshot<span>Behind the scenes</span></div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="bts p1.png" alt="BTS p1" />
+            <div class="gallery-caption">Dev Process (Part 1)<span>Game development</span></div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="bts p2.png" alt="BTS p2" />
+            <div class="gallery-caption">Dev Process (Part 2)<span>Game development</span></div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="bts2 p1.png" alt="BTS2 p1" />
+            <div class="gallery-caption">Dev Process 2 (Part 1)<span>Game development</span></div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="bts2 pt2.png" alt="BTS2 pt2" />
+            <div class="gallery-caption">Dev Process 2 (Part 2)<span>Game development</span></div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="bts3 p1.png" alt="BTS3 p1" />
+            <div class="gallery-caption">Dev Process 3 (Part 1)<span>Game development</span></div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="bts3 pt2.png" alt="BTS3 pt2" />
+            <div class="gallery-caption">Dev Process 3 (Part 2)<span>Game development</span></div>
+          </div>
+
+          <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+            <img src="bts4 p1.png" alt="BTS4 p1" />
+            <div class="gallery-caption">Dev Process 4 (Part 1)<span>Game development</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience">
+        <h2>Concept Art & Design Experience</h2>
+        <div class="card">
+          <ul>
+            <li><strong>Character & Asset Design:</strong> Designed full-body character blueprints, clothing callouts, and rendered concepts for academic projects.</li>
+            <li><strong>Cinematic Storyboards:</strong> Created multi-panel action storyboards demonstrating camera movement callouts, shot composition, and narrative pacing.</li>
+            <li><strong>Collaborative Illustration:</strong> Worked alongside peers on detailed digital artwork rendering and character studies.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Technical & Core Skills</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Game Engines & Programming</h3>
+            <div class="tags">
+              <span class="tag">Unity 2D</span>
+              <span class="tag">Unity 3D (Universal 3D)</span>
+              <span class="tag">C#</span>
+              <span class="tag">Python (Pygame)</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Design & Creative Tools</h3>
+            <div class="tags">
+              <span class="tag">ibisPaint</span>
+              <span class="tag">Canva</span>
+              <span class="tag">Figma (Basic)</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Development Tools</h3>
+            <div class="tags">
+              <span class="tag">Visual Studio Code</span>
+              <span class="tag">GitHub Desktop</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Core Competencies</h3>
+            <div class="tags">
+              <span class="tag">2D Concept Art</span>
+              <span class="tag">Character Design</span>
+              <span class="tag">Storyboarding</span>
+              <span class="tag">Level Design</span>
+              <span class="tag">UI/UX Design</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="events">
+        <h2>Events, Workshops & Certifications</h2>
+        <div class="card">
+          <ul>
+            <li><strong>Participant – Global Game Jam (GGJ) 2026:</strong> Collaborated with developers and designers under tight deadlines to rapidly prototype, program, and design game mechanics within a 48-hour hackathon environment.</li>
+            <li><strong>Attendee – Masterclass Adobe Illustrator Workshop:</strong> Gained hands-on practical training in vector graphics, scalable asset creation, and graphic design workflows for UI/UX and game art.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="references">
+        <h2>References</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Pn. Fadhlina binti Mohd Razali</h3>
+            <p><strong>Internship Coordinator / Lecturer</strong><br>Faculty of Arts, Computing and Creative Industry (FSKIK), UPSI</p>
+            <p style="margin-top:0.4rem;">Phone: 05-450 6570<br>Email: <a href="mailto:fadhlina@meta.upsi.edu.my">fadhlina@meta.upsi.edu.my</a></p>
+          </div>
+
+          <div class="card">
+            <h3>Puan Nur Saadah binti Fathil</h3>
+            <p><strong>Head of Diploma in Game Design & Development Program / Lecturer</strong><br>Faculty of Arts, Computing and Creative Industry (FSKIK), UPSI</p>
+            <p style="margin-top:0.4rem;">Phone: 05-450 5051<br>Email: <a href="mailto:nursaadah@meta.upsi.edu.my">nursaadah@meta.upsi.edu.my</a></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT ME SECTION -->
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <p class="summary" style="margin-bottom: 1rem;">
+          I am driven to continuously grow, stay competitive, and gain hands-on experience in the game industry. Eager to learn and contribute my skills in Unity and 2D design—let’s connect and build something great together!
+        </p>
+
+        <div class="contact-grid">
+          <a href="mailto:nurhaziqahazmi48@gmail.com" class="contact-card">
+            <span class="contact-label">Gmail</span>
+            <strong>nurhaziqahazmi48@gmail.com</strong>
+          </a>
+
+          <a href="tel:+601111486921" class="contact-card">
+            <span class="contact-label">Phone / WhatsApp</span>
+            <strong>+60 11-1148 6921</strong>
+          </a>
+
+          <a href="https://hazzy4.itch.io/" target="_blank" class="contact-card">
+            <span class="contact-label">itch.io</span>
+            <strong>hazzy4.itch.io ↗</strong>
+          </a>
+
+          <a href="https://www.linkedin.com/in/nur-haziqah-a10477434?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="contact-card">
+            <span class="contact-label">LinkedIn</span>
+            <strong>Nur Haziqah ↗</strong>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Nur Haziqah Binti Azmi
+    </footer>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="Expanded view" />
+  </div>
+
+  <script>
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').classList.add('active');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+    }
+  </script>
+</body>
+</html>
